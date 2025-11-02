@@ -1,0 +1,7 @@
+{
+  "name": "صحتى Sehaty AI",
+  "description": "An application to analyze the components of any food, medicine, or cosmetic product from its image using AI, with a focus on highlighting warnings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
